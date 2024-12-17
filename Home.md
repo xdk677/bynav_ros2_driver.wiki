@@ -8,21 +8,9 @@ ros2 run demo_nodes_cpp talker
 ### 一个命令栏监听：
 source /opt/ros/humble/setup.bash
 ros2 run demo_nodes_py listener
+## 2、解压文件及编译
 
-2、  解压文件及编译
 
-解压后的文件夹
-
-配置NMEA语句输出
-
-配置其他语句输出
-
-配置网口或者串口参数，组合导航IMU参数
-
-配置差分
-Set up your environment by sourcing the following file.
-# Replace ".bash" with your shell if you're not using bash
-# Possible values are: setup.bash, setup.sh, setup.zsh
 source /opt/ros/humble/setup.bash
 
 # 安装依赖
@@ -34,7 +22,7 @@ source /opt/ros/humble/setup.bash
 ./install_dependencies.sh offline
 
 # 编译
-运行脚本文件 build.sh
+运行脚本文件bash build.sh
 bash build.sh
 
 
